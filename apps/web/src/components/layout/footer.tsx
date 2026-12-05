@@ -30,11 +30,16 @@ export function Footer() {
             </p>
 
             <div className="flex gap-3 items-center">
-                <div className="border-1 rounded-[var(--border-radius)] p-[2px_8px] text-sm">
-                    <a href={`mailto:${appConfig.mailId}`}>{appConfig.mailId}</a>
+                <div className="p-[2px_0px] text-sm font-medium">
+                    <a
+                        href={`mailto:${appConfig.mailId}`}
+                        target="_blank"
+                    >
+                        Contact Us
+                    </a>
                 </div>
 
-                <div className="border-r-1 h-[20px]"></div>
+                <div className="border-r-2 h-[16px]"></div>
 
                 {socialLinks.map(({ label, href, title, icon: Icon }) => (
                     <Link
