@@ -8,37 +8,31 @@
         "lint": "eslint"
     },
     "dependencies": {
-        "@base-ui/react": "catalog:",
-        "@lucide/lab": "catalog:",
-        "@microsoft/clarity": "catalog:",
-        "@vercel/analytics": "catalog:",
-        "@vercel/speed-insights": "catalog:",
-        "class-variance-authority": "catalog:",
-        "cn": "catalog:",
-        "lucide-react": "catalog:",
-        "next": "catalog:",
-        "next-themes": "catalog:",
-        "postcss": "catalog:",
-        "react": "catalog:",
-        "react-dom": "catalog:",
-        "react-icons": "catalog:",
-        "shadcn": "catalog:",
-        "tw-animate-css": "catalog:"
+        "@base-ui/react": "catalog:ui",
+        "@lucide/lab": "catalog:ui",
+        "@microsoft/clarity": "catalog:monitoring",
+        "@vercel/analytics": "catalog:monitoring",
+        "@vercel/speed-insights": "catalog:monitoring",
+        "class-variance-authority": "catalog:ui",
+        "cn": "catalog:ui",
+        "lucide-react": "catalog:ui",
+        "next": "catalog:default",
+        "next-themes": "catalog:ui",
+        "postcss": "catalog:styling",
+        "react": "catalog:default",
+        "react-dom": "catalog:ui",
+        "react-icons": "catalog:ui",
+        "shadcn": "catalog:development",
+        "tw-animate-css": "catalog:styling"
     },
     "devDependencies": {
-        "@tailwindcss/postcss": "catalog:",
-        "@types/node": "catalog:",
-        "@types/react": "catalog:",
-        "@types/react-dom": "catalog:",
-        "babel-plugin-react-compiler": "catalog:",
-        "eslint-config-next": "catalog:",
-        "sass": "catalog:",
-        "tailwindcss": "catalog:"
-    },
-    "overrides": {
-        "@types/react": "catalog:",
-        "@types/react-dom": "catalog:",
-        "postcss": "catalog:",
-        "sharp": "catalog:"
+        "@tailwindcss/postcss": "catalog:styling",
+        "@types/node": "catalog:types",
+        "@types/react": "catalog:types",
+        "@types/react-dom": "catalog:types",
+        "babel-plugin-react-compiler": "catalog:development",
+        "eslint-config-next": "catalog:development",
+        "sass": "catalog:styling",
+        "tailwindcss": "catalog:styling"
     }
 }

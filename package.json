@@ -11,10 +11,10 @@
         "lint": "turbo lint"
     },
     "devDependencies": {
-        "turbo": "catalog:",
-        "@types/node": "catalog:",
-        "typescript": "catalog:",
-        "eslint": "catalog:"
+        "turbo": "catalog:default",
+        "typescript": "catalog:default",
+        "@types/node": "catalog:types",
+        "eslint": "catalog:development"
     },
     "engines": {
         "node": ">=24.22.3"

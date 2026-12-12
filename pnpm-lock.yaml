@@ -173,78 +173,83 @@ settings:
 
 catalogs:
   default:
-    '@base-ui/react':
-      specifier: ^1.8.0
-      version: 1.9.0
-    '@lucide/lab':
-      specifier: ^0.1.2
-      version: 0.1.2
-    '@microsoft/clarity':
-      specifier: ^1.0.2
-      version: 1.0.2
-    '@tailwindcss/postcss':
-      specifier: ^4.3.0
-      version: 4.3.5
-    '@types/node':
-      specifier: 24.1.0
-      version: 24.1.0
-    '@vercel/analytics':
-      specifier: ^2.0.1
-      version: 2.0.1
-    '@vercel/speed-insights':
-      specifier: ^2.0.0
-      version: 2.1.1
+    next:
+      specifier: 16.5.0
+      version: 16.5.0
+    react:
+      specifier: 19.2.4
+      version: 19.2.4
+    turbo:
+      specifier: 2.11.13
+      version: 2.11.13
+    typescript:
+      specifier: 6.0.3
+      version: 6.0.3
+  development:
     babel-plugin-react-compiler:
       specifier: ^1.0.0
       version: 1.0.0
-    class-variance-authority:
-      specifier: ^0.7.1
-      version: 0.7.1
-    cn:
-      specifier: ^0.4.0
-      version: 0.4.0
     eslint:
       specifier: 9.39.1
       version: 9.39.1
     eslint-config-next:
       specifier: 16.2.10
       version: 16.2.10
+    shadcn:
+      specifier: ^4.21.0
+      version: 4.24.1
+  monitoring:
+    '@microsoft/clarity':
+      specifier: ^1.0.2
+      version: 1.0.2
+    '@vercel/analytics':
+      specifier: ^2.0.1
+      version: 2.0.1
+    '@vercel/speed-insights':
+      specifier: ^2.0.0
+      version: 2.1.1
+  styling:
+    '@tailwindcss/postcss':
+      specifier: ^4.3.0
+      version: 4.3.5
+    sass:
+      specifier: ^1.101.3
+      version: 1.108.2
+    tailwindcss:
+      specifier: ^4
+      version: 4.3.5
+    tw-animate-css:
+      specifier: ^1.4.0
+      version: 1.4.0
+  types:
+    '@types/node':
+      specifier: 24.1.0
+      version: 24.1.0
+  ui:
+    '@base-ui/react':
+      specifier: ^1.8.0
+      version: 1.9.0
+    '@lucide/lab':
+      specifier: ^0.1.2
+      version: 0.1.2
+    class-variance-authority:
+      specifier: ^0.7.1
+      version: 0.7.1
+    cn:
+      specifier: ^0.4.0
+      version: 0.4.0
     lucide-react:
       specifier: ^1.25.0
       version: 1.88.0
-    next:
-      specifier: 16.5.0
-      version: 16.5.0
     next-themes:
       specifier: ^0.4.6
       version: 0.4.6
-    react:
-      specifier: 19.2.4
-      version: 19.2.4
     react-dom:
       specifier: 19.2.4
       version: 19.2.4
     react-icons:
       specifier: ^5.7.0
       version: 5.7.0
-    sass:
-      specifier: ^1.101.3
-      version: 1.108.2
-    shadcn:
-      specifier: ^4.21.0
-      version: 4.24.1
-    tailwindcss:
-      specifier: ^4
-      version: 4.3.5
-    turbo:
-      specifier: 2.11.13
-      version: 2.11.13
-    tw-animate-css:
-      specifier: ^1.4.0
-      version: 1.4.0
-    typescript:
-      specifier: 6.0.3
-      version: 6.0.3
 
 overrides:
   '@types/react': 19.2.17
@@ -257,74 +262,74 @@ importers:
   .:
     devDependencies:
       '@types/node':
-        specifier: 'catalog:'
+        specifier: catalog:types
         version: 24.1.0
       eslint:
-        specifier: 'catalog:'
+        specifier: catalog:development
         version: 9.39.1(jiti@2.7.0)(supports-color@7.2.0)
       turbo:
-        specifier: 'catalog:'
+        specifier: catalog:default
         version: 2.11.13
       typescript:
-        specifier: 'catalog:'
+        specifier: catalog:default
         version: 6.0.3
 
   apps/web:
     dependencies:
       '@base-ui/react':
-        specifier: 'catalog:'
+        specifier: catalog:ui
         version: 1.9.0(@types/react@19.2.17)(react-dom@19.2.4(react@19.2.4))(react@19.2.4)
       '@lucide/lab':
-        specifier: 'catalog:'
+        specifier: catalog:ui
         version: 0.1.2
       '@microsoft/clarity':
-        specifier: 'catalog:'
+        specifier: catalog:monitoring
         version: 1.0.2
       '@vercel/analytics':
-        specifier: 'catalog:'
+        specifier: catalog:monitoring
         version: 2.0.1(next@16.5.0(@babel/core@7.29.17(supports-color@7.2.0))(@types/node@24.1.0)(babel-plugin-react-compiler@1.0.0)(react-dom@19.2.4(react@19.2.4))(react@19.2.4)(sass@1.108.2))(react@19.2.4)
       '@vercel/speed-insights':
-        specifier: 'catalog:'
+        specifier: catalog:monitoring
         version: 2.1.1(next@16.5.0(@babel/core@7.29.17(supports-color@7.2.0))(@types/node@24.1.0)(babel-plugin-react-compiler@1.0.0)(react-dom@19.2.4(react@19.2.4))(react@19.2.4)(sass@1.108.2))(react@19.2.4)
       class-variance-authority:
-        specifier: 'catalog:'
+        specifier: catalog:ui
         version: 0.7.1
       cn:
-        specifier: 'catalog:'
+        specifier: catalog:ui
         version: 0.4.0
       lucide-react:
-        specifier: 'catalog:'
+        specifier: catalog:ui
         version: 1.88.0(@types/react@19.2.17)(react@19.2.4)
       next:
-        specifier: 'catalog:'
+        specifier: catalog:default
         version: 16.5.0(@babel/core@7.29.17(supports-color@7.2.0))(@types/node@24.1.0)(babel-plugin-react-compiler@1.0.0)(react-dom@19.2.4(react@19.2.4))(react@19.2.4)(sass@1.108.2)
       next-themes:
-        specifier: 'catalog:'
+        specifier: catalog:ui
         version: 0.4.6(react-dom@19.2.4(react@19.2.4))(react@19.2.4)
       postcss:
         specifier: 8.5.25
         version: 8.5.25
       react:
-        specifier: 'catalog:'
+        specifier: catalog:default
         version: 19.2.4
       react-dom:
-        specifier: 'catalog:'
+        specifier: catalog:ui
         version: 19.2.4(react@19.2.4)
       react-icons:
-        specifier: 'catalog:'
+        specifier: catalog:ui
         version: 5.7.0(react@19.2.4)
       shadcn:
-        specifier: 'catalog:'
+        specifier: catalog:development
         version: 4.24.1(supports-color@7.2.0)
       tw-animate-css:
-        specifier: 'catalog:'
+        specifier: catalog:styling
         version: 1.4.0
     devDependencies:
       '@tailwindcss/postcss':
-        specifier: 'catalog:'
+        specifier: catalog:styling
         version: 4.3.5
       '@types/node':
-        specifier: 'catalog:'
+        specifier: catalog:types
         version: 24.1.0
       '@types/react':
         specifier: 19.2.17
@@ -333,16 +338,16 @@ importers:
         specifier: 19.2.3
         version: 19.2.3(@types/react@19.2.17)
       babel-plugin-react-compiler:
-        specifier: 'catalog:'
+        specifier: catalog:development
         version: 1.0.0
       eslint-config-next:
-        specifier: 'catalog:'
+        specifier: catalog:development
         version: 16.2.10(@typescript-eslint/parser@8.74.0(eslint@9.39.1(jiti@2.7.0)(supports-color@7.2.0))(supports-color@7.2.0)(typescript@6.0.3))(eslint@9.39.1(jiti@2.7.0)(supports-color@7.2.0))(supports-color@7.2.0)(typescript@6.0.3)
       sass:
-        specifier: 'catalog:'
+        specifier: catalog:styling
         version: 1.108.2
       tailwindcss:
-        specifier: 'catalog:'
+        specifier: catalog:styling
         version: 4.3.5
 
 packages:
