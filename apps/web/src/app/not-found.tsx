@@ -22,7 +22,7 @@ export default function NotFound() {
                 <div className="mt-3 flex flex-col items-center justify-center gap-3 sm:flex-row">
                     <Link
                         href="/"
-                        className="inline-flex w-full items-center justify-center rounded-[var(--border-radius)] bg-slate-900 p-[6px_12px] text-sm font-medium text-white shadow-sm transition hover:bg-slate-800 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-600 sm:w-auto dark:bg-white dark:text-slate-900 dark:hover:bg-slate-100"
+                        className="inline-flex w-full items-center justify-center rounded-[var(--border-radius)] bg-slate-900 border border-slate-900 p-[6px_12px] text-sm font-medium text-white shadow-sm transition hover:bg-slate-800 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-600 sm:w-auto dark:bg-white dark:text-slate-900 dark:hover:bg-slate-100"
                     >
                         Return home
                     </Link>
@@ -30,7 +30,7 @@ export default function NotFound() {
                     <button
                         type="button"
                         onClick={() => router.back()}
-                        className="inline-flex w-full items-center justify-center rounded-[var(--border-radius)] border border-slate-200 bg-white p-[6px_12px] text-sm font-medium text-slate-700 shadow-sm transition hover:bg-slate-50 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-600 sm:w-auto dark:border-slate-800 dark:bg-slate-900 dark:text-slate-300 dark:hover:bg-slate-800"
+                        className="hover:cursor-pointer inline-flex w-full items-center justify-center rounded-[var(--border-radius)] border bg-white p-[6px_12px] text-sm font-medium text-slate-700 transition hover:bg-slate-50 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-600 sm:w-auto dark:border-slate-800 dark:bg-slate-900 dark:text-slate-300 dark:hover:bg-slate-800"
                     >
                         Go back
                     </button>
