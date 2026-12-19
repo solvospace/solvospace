@@ -1,6 +1,6 @@
 const appConfig = {
     name: "Solvospace",
-    description: "Built. Open. Beyond.",
+    description: "Open-Source Software Company",
     links: {
         website: new URL("https://solvospace.com"),
         github: new URL("https://github.com/solvospace"),

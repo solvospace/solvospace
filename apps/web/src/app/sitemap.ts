@@ -4,7 +4,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     return [
         {
             url: "https://solvospace.com",
-            lastModified: new Date("2026-10-12"),
+            lastModified: new Date("2026-12-19"),
         },
     ];
 }

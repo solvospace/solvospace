@@ -13,7 +13,7 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-    title: appConfig.name,
+    title: `${appConfig.name}: ${appConfig.description}`,
     description: appConfig.description,
 };
 
