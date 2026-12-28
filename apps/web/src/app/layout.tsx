@@ -22,16 +22,16 @@ const jsonLd = {
     "@graph": [
         {
             "@type": "WebSite",
-            "@id": `${appConfig.links.website}/#website`,
+            "@id": `${appConfig.links.website.href}/#website`,
             name: appConfig.name,
-            url: appConfig.links.website,
+            url: appConfig.links.website.href,
         },
         {
             "@type": "Organization",
-            "@id": `${appConfig.links.website}/#organization`,
+            "@id": `${appConfig.links.website.href}/#organization`,
             name: appConfig.name,
-            url: appConfig.links.website,
-            sameAs: [appConfig.links.github, appConfig.links.linkedin],
+            url: appConfig.links.website.href,
+            sameAs: [appConfig.links.github.href, appConfig.links.linkedin.href, appConfig.links.x.href],
         },
     ],
 };
