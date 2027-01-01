@@ -14,9 +14,14 @@ type Project = {
 };
 
 const projectList: Project[] = [
-    { name: "Secret Terminal", description: "A crypto app", status: "Active", link: "https://www.secretterminal.com/" },
+    { name: "Letter Terminal", description: "Open-source workplace collaboration framework.", status: "In Development" },
+    {
+        name: "Secret Terminal",
+        description: "Open-source platform for the crypto ecosystem.",
+        status: "Active",
+        link: "https://www.secretterminal.com/",
+    },
     { name: "Service JS", description: "Reusable Components and Services", status: "In Development" },
-    { name: "Letter Terminal", description: "Write. Organize. Build.", status: "In Development" },
 ];
 
 export default function Home() {
